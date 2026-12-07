@@ -1,0 +1,11 @@
+{
+  "name": "a2ui-claude-code",
+  "owner": { "name": "DusanLuketic" },
+  "plugins": [
+    {
+      "name": "a2ui",
+      "source": "./",
+      "description": "Lets Claude answer with A2UI 1.0 cards (choices, forms, summaries) drawn in the chat; presses come back as A2UI actions."
+    }
+  ]
+}

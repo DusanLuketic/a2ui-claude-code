@@ -1,0 +1,6 @@
+{
+  "name": "a2ui",
+  "version": "0.1.0",
+  "description": "Lets Claude answer with A2UI 1.0 cards (choices, forms, summaries) drawn in the chat; presses come back as A2UI actions.",
+  "types": "./types/index.d.ts"
+}
